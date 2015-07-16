@@ -12,5 +12,8 @@ When a shipment is created we notify you
 We fetch the status of a shipment
 - GET /shipment/{id}
 
+Fetch special options (like signature on delivery, not at neighbors)
+- GET /shipment/{id}/options
+
 Printing a shipping label
-- GET /shipment/{id}/label
+- POST /shipment/{id}/label
