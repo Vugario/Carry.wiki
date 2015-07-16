@@ -1,4 +1,3 @@
-# External Services
 Integrations rely on a concept named "External Services". This means that you provide us with the url to your API. We will call your API when information is required or actions are performed. For example, when shipping methods need to be fetched we'll call your API.
 
 ## Endpoints
