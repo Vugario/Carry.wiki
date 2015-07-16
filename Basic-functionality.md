@@ -8,3 +8,6 @@ Configure all carrier settings
 - Shipping methods in the checkout
 - Generating track and trace codes
 - Package status
+
+# Application links
+- Add links in the admin that redirect to actions in your application
