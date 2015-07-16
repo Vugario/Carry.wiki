@@ -16,4 +16,5 @@ Fetch special options (like signature on delivery, not at neighbors)
 - GET /shipment/{id}/options
 
 Printing a shipping label
-- POST /shipment/{id}/label
+- POST /labels
+- POST /labels/bulk
