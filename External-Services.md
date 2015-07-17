@@ -18,3 +18,23 @@ Fetch special options (like signature on delivery, not at neighbors)
 Printing a shipping label
 - POST /labels
 - POST /labels/bulk
+
+### External service object
+The externalService will receive a new field named `actions`. This describes what actions are available in the administration panel. A list with all available actions will be published at a later stage.
+
+```json
+{
+  "type": "shipment",
+  "name": "Your shipping service",
+  "urlEndpoint": "https://api.yourdomain.com/",
+  "rateEstimate": true,
+  "isActive": true,
+  "actions": [
+    "shipment",
+    "shipment.options",
+    "shipment.status",
+    "label.bulk",
+    "label.bulk.retour",
+  ]
+}
+```
